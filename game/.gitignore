@@ -1,0 +1,22 @@
+# Build results
+bin/
+obj/
+
+# Rider / IntelliJ files
+.idea/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependency folders (rare but safe)
+packages/
